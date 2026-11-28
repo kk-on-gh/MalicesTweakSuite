@@ -2,6 +2,11 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.2.1] - 2026-11-28
+
+### Fixed
+- **Field Guide Coats:** no coats, alerts or found states showed with Field Guide Forever 0.8.31 when ForeverCore starts it late, as it does with the standalone ForeverCore installed. The module now waits for Field Guide's API instead of checking once at load.
+
 ## [0.2] - 2026-11-24
 
 ### Added

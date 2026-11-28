@@ -45,17 +45,22 @@ ns.issecret = issecret
 ns.preview = nil
 ns.previewFound = false
 
+-- FGF's files can run after ours (ForeverCore defers them until it activates), so look again until found.
 local api
+local booted = false
 local function ResolveAPI()
+    if api then return api end
     local fg = FieldGuideForever and FieldGuideForever.API
     if fg and fg.version == 3 and type(fg.SpawnTier) == "function" then
         api = fg
+        if booted then C_Timer.After(0, ns.Refresh) end
     end
+    return api
 end
 
 -- The unit's real coat (preview ignored), or nil when it is below minTier.
 function ns.SpawnTier(unit, minTier)
-    if not api then return nil end
+    if not ResolveAPI() then return nil end
     local tier = api.SpawnTier(unit)
     local rank = tier and RANK[tier]
     if rank and rank > 0 and rank >= (RANK[minTier] or 1) then return tier end
@@ -83,7 +88,7 @@ end
 -- The unit's species row from FGF (preview ignored), or nil when unknown
 -- (unreadable GUID, species not in FGF's catalogue).
 function ns.Specimen(unit)
-    if not api or type(api.Specimen) ~= "function" then return nil end
+    if not ResolveAPI() or type(api.Specimen) ~= "function" then return nil end
     local id = SpeciesId(unit)
     if not id then return nil end
     local row = specimens[id]
@@ -170,15 +175,24 @@ end
 
 local boot = CreateFrame("Frame")
 boot:RegisterEvent("ADDON_LOADED")
-boot:SetScript("OnEvent", function(self, _, name)
-    if name ~= ADDON then return end
-    self:UnregisterAllEvents()
-    FieldGuideCoatsDB = FieldGuideCoatsDB or {}
-    Fill(FieldGuideCoatsDB, DEFAULTS)
-    ns.db = FieldGuideCoatsDB
-    ResolveAPI()
-    ns.RegisterOptions()
-    ns.Arm()
+boot:SetScript("OnEvent", function(self, event, name)
+    if event == "ADDON_LOADED" then
+        if name ~= ADDON then return end
+        self:UnregisterEvent("ADDON_LOADED")
+        FieldGuideCoatsDB = FieldGuideCoatsDB or {}
+        Fill(FieldGuideCoatsDB, DEFAULTS)
+        ns.db = FieldGuideCoatsDB
+        ResolveAPI()
+        booted = true
+        ns.RegisterOptions()
+        ns.Arm()
+        if not api then
+            self:RegisterEvent("PLAYER_LOGIN")
+            self:RegisterEvent("PLAYER_ENTERING_WORLD")
+        end
+        return
+    end
+    if ResolveAPI() then self:UnregisterAllEvents() end
 end)
 
 SLASH_FIELDGUIDECOATS1 = "/fgcoats"
