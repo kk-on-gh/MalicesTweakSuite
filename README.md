@@ -8,7 +8,7 @@ Every module starts switched off and does no work until you turn something on.
 
 ## Installation
 
-Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton` and `MalicesTweakSuite_HawkWatch` folders.
+Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton`, `MalicesTweakSuite_HawkWatch` and `MalicesTweakSuite_DispelWatch` folders.
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
@@ -52,6 +52,14 @@ EllesmereUI's minimap groups addon buttons, but it skips MobInfo2's, so it sits 
 
 A movable tile for Summon Hawk: which of your two hawks are out, how long each has left, and the cooldown Summon Hawk shares with Arcane Shot. Optionally outlines the tile in combat when a hawk is missing or the older one is about to leave.
 
+### Dispel Watch
+
+*Classes with a cure spell.* `/dispelwatch`
+
+Click-to-cure buttons on EllesmereUI party and raid frames. A small button appears on a player's frame while they have a debuff you can remove, and clicking it with any mouse button casts the right cure. Clicks on the rest of the frame still work as before. Your EllesmereUI player and focus frames can get them too. Several debuff types at once stack, the most important on top.
+
+It can also play a sound when such a debuff lands on you or your group, in combat too. The sound covers the debuffs on Dispel Watch's list, which it learns as you play (out of combat) or copies from Decursive. Ignore any debuff on the list to silence it; where the game allows it, its button is hidden too.
+
 ## Requirements
 
 - EllesmereUI.
@@ -60,6 +68,7 @@ A movable tile for Summon Hawk: which of your two hawks are out, how long each h
 ## Notes
 
 - Not affiliated with EllesmereUI or Field Guide Forever. This addon only uses EllesmereUI's public plugin API and contains none of its code.
+- Dispel Watch's optional Decursive Alert sound and its Decursive import read Decursive's own files and saved data while it's installed; nothing from Decursive is included.
 - Party Compass's arrow art comes from Magic Quest Tracker (GPL v3). Field Guide Coats uses Field Guide Forever's laurel art (GPL-3.0-or-later). See the included notices.
 
 ## A few words

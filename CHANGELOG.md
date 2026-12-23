@@ -2,6 +2,17 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.3] - 2026-12-22
+
+### Added
+- **Dispel Watch** module: click-to-cure buttons on EllesmereUI party and raid frames. A small button shows on a player's frame only while they have a debuff you can remove, one per debuff type, and any mouse button on it casts the right cure. Off by default. `/dispelwatch` opens its options.
+  - Sound alert when a debuff you can remove lands on you or your group, in combat too. It covers the debuffs on its list, learned as you play or imported from Decursive.
+  - Optional buttons on your EllesmereUI player and focus frames too (focus only while friendly), each with its own position and size.
+  - EllesmereUI border styles (Pixels by default), border size and color, and an optional animated glow.
+  - Ignore any debuff on the list: no sound, and no button where the game allows it.
+  - A preview on the settings page drawn from your own party or raid frame, and Test Mode, which puts sample buttons on your real frames. Both follow your changes as you make them.
+  - The debuff list has a search box and a type filter.
+
 ## [0.2.2] - 2026-12-22
 
 ### Fixed
