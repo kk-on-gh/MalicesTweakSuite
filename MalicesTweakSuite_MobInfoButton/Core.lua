@@ -97,6 +97,9 @@ boot:RegisterEvent("ADDON_LOADED")
 boot:SetScript("OnEvent", function(self, _, name)
     if name ~= ADDON then return end
     self:UnregisterAllEvents()
+    -- Without MobInfo2 the module stays dormant.
+    local isLoaded = C_AddOns and C_AddOns.IsAddOnLoaded or IsAddOnLoaded
+    if not isLoaded(SOURCE) then return end
     MobInfoButtonDB = MobInfoButtonDB or {}
     for k, v in pairs(DEFAULTS) do
         if MobInfoButtonDB[k] == nil then MobInfoButtonDB[k] = type(v) == "table" and {} or v end

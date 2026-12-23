@@ -2,6 +2,11 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.2.2] - 2026-12-22
+
+### Fixed
+- **Field Guide Coats** and **MobInfo2 Button:** the game warned about a missing dependency when Field Guide Forever or MobInfo2 wasn't installed. Each module now stays quietly switched off until its addon is installed.
+
 ## [0.2.1] - 2026-11-28
 
 ### Fixed

@@ -179,6 +179,11 @@ boot:SetScript("OnEvent", function(self, event, name)
     if event == "ADDON_LOADED" then
         if name ~= ADDON then return end
         self:UnregisterEvent("ADDON_LOADED")
+        -- Without Field Guide Forever the module stays dormant.
+        local isLoaded = C_AddOns and C_AddOns.IsAddOnLoaded or IsAddOnLoaded
+        if not isLoaded("FieldGuideForever") then return end
+        SLASH_FIELDGUIDECOATS1 = "/fgcoats"
+        SlashCmdList.FIELDGUIDECOATS = function() MalicesTweakSuite.Open("FieldGuideCoats") end
         FieldGuideCoatsDB = FieldGuideCoatsDB or {}
         Fill(FieldGuideCoatsDB, DEFAULTS)
         ns.db = FieldGuideCoatsDB
@@ -194,6 +199,3 @@ boot:SetScript("OnEvent", function(self, event, name)
     end
     if ResolveAPI() then self:UnregisterAllEvents() end
 end)
-
-SLASH_FIELDGUIDECOATS1 = "/fgcoats"
-SlashCmdList.FIELDGUIDECOATS = function() MalicesTweakSuite.Open("FieldGuideCoats") end
