@@ -8,7 +8,7 @@ Every module starts switched off and does no work until you turn something on.
 
 ## Installation
 
-Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton`, `MalicesTweakSuite_HawkWatch` and `MalicesTweakSuite_DispelWatch` folders.
+Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton`, `MalicesTweakSuite_MinimapIcons`, `MalicesTweakSuite_HawkWatch` and `MalicesTweakSuite_DispelWatch` folders.
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
@@ -46,6 +46,10 @@ Field Guide Forever marks silver, gold and shiny creatures, but it draws those m
 
 EllesmereUI's minimap groups addon buttons, but it skips MobInfo2's, so it sits loose on the map. This module lets EllesmereUI group it with the rest. MobInfo2's own Show Minimap Button option still hides it.
 
+### Minimap Icons
+
+EllesmereUI's minimap groups addon buttons at one size, but some addons draw their icon at a fixed size and stick out. Force Icon Sizes shrinks those to match the rest, in the group and on the button row.
+
 ### Hawk Watch
 
 *Hunters with the Summon Hawk talent.* Does nothing without it. `/hawkwatch`
@@ -67,7 +71,7 @@ It can also play a sound when such a debuff lands on you or your group, in comba
 
 ## Notes
 
-- Not affiliated with EllesmereUI or Field Guide Forever. This addon only uses EllesmereUI's public plugin API and contains none of its code.
+- Not affiliated with EllesmereUI or Field Guide Forever. This addon contains none of EllesmereUI's code.
 - Dispel Watch's optional Decursive Alert sound and its Decursive import read Decursive's own files and saved data while it's installed; nothing from Decursive is included.
 - Party Compass's arrow art comes from Magic Quest Tracker (GPL v3). Field Guide Coats uses Field Guide Forever's laurel art (GPL-3.0-or-later). See the included notices.
 

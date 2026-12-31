@@ -2,6 +2,11 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.4] - 2026-12-30
+
+### Added
+- **Minimap Icons** module: Force Icon Sizes shrinks addon icons that are bigger than the rest in EllesmereUI's minimap button group and button row (Wuber's, for example). Off by default.
+
 ## [0.3] - 2026-12-22
 
 ### Added
