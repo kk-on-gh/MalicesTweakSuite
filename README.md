@@ -8,7 +8,7 @@ Every module starts switched off and does no work until you turn something on.
 
 ## Installation
 
-Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton`, `MalicesTweakSuite_MinimapIcons`, `MalicesTweakSuite_HawkWatch` and `MalicesTweakSuite_DispelWatch` folders.
+Install via CurseForge, Wago, or a CurseForge-compatible addon manager. Or download the zip from [Releases](https://github.com/kk-on-gh/MalicesTweakSuite/releases) and extract it into your `Interface/AddOns` directory: you should end up with `MalicesTweakSuite`, `MalicesTweakSuite_PartyCompass`, `MalicesTweakSuite_FieldGuideCoats`, `MalicesTweakSuite_MobInfoButton`, `MalicesTweakSuite_MinimapIcons`, `MalicesTweakSuite_NameplateHealth`, `MalicesTweakSuite_HawkWatch` and `MalicesTweakSuite_DispelWatch` folders.
 
 See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
@@ -49,6 +49,10 @@ EllesmereUI's minimap groups addon buttons, but it skips MobInfo2's, so it sits 
 ### Minimap Icons
 
 EllesmereUI's minimap groups addon buttons at one size, but some addons draw their icon at a fixed size and stick out. Force Icon Sizes shrinks those to match the rest, in the group and on the button row.
+
+### Nameplate Health
+
+Hides the health bar on friendly players' EllesmereUI nameplates while they're at full health. The name stays, and the bar comes back as soon as they're hurt. Needs EllesmereUI's friendly nameplates set to show health bars, not names only.
 
 ### Hawk Watch
 

@@ -2,6 +2,11 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.5] - 2026-12-31
+
+### Added
+- **Nameplate Health** module: Hide Full Health Bars hides the health bar on friendly players' nameplates while they're at full health. The name stays. Off by default.
+
 ## [0.4] - 2026-12-30
 
 ### Added
