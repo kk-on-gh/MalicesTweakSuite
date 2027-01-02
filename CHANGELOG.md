@@ -2,6 +2,11 @@
 
 Malice's Tweak Suite for EllesmereUI. One version for the whole suite.
 
+## [0.5.1] - 2027-01-01
+
+### Changed
+- **Nameplate Health:** the name and guild line move down by the bar's height while the bar is hidden, so they no longer float high above the character.
+
 ## [0.5] - 2026-12-31
 
 ### Added

@@ -52,7 +52,7 @@ EllesmereUI's minimap groups addon buttons at one size, but some addons draw the
 
 ### Nameplate Health
 
-Hides the health bar on friendly players' EllesmereUI nameplates while they're at full health. The name stays, and the bar comes back as soon as they're hurt. Needs EllesmereUI's friendly nameplates set to show health bars, not names only.
+Hides the health bar on friendly players' EllesmereUI nameplates while they're at full health. The name drops into the bar's place, and the bar comes back as soon as they're hurt. Needs EllesmereUI's friendly nameplates set to show health bars, not names only.
 
 ### Hawk Watch
 

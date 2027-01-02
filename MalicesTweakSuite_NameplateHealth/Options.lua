@@ -9,7 +9,7 @@ local function Page(parent, y)
     _, h = W:SectionHeader(parent, "NAMEPLATE HEALTH", y); y = y - h
     _, h = W:DualRow(parent, y,
         { type = "toggle", text = "Hide Full Health Bars",
-            tooltip = "Hide the health bar on friendly players' nameplates while they're at full health. Their name stays, and the bar comes back as soon as they're hurt. Needs EllesmereUI's friendly nameplates set to show health bars, not names only.",
+            tooltip = "Hide the health bar on friendly players' nameplates while they're at full health. Their name drops into the bar's place, and the bar comes back as soon as they're hurt. Needs EllesmereUI's friendly nameplates set to show health bars, not names only.",
             getValue = function() return ns.db.enabled end,
             setValue = function(v)
                 ns.db.enabled = v
